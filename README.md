@@ -1,4 +1,4 @@
-currently trying to make llm slop provable.
+currently trying to make llm slop reliable.
 
 ### published
 
