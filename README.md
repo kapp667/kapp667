@@ -1,4 +1,4 @@
-currently trying to make llm slop reliable.
+currently trying to make llm slop less sloppy.
 
 ### published
 
