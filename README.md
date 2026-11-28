@@ -7,4 +7,4 @@ currently trying to make llm slop less sloppy.
 
 ### coming
 
-everything else stays private until it stops lying too.
+everything else stays private until it stops being sloppy.
